@@ -1,0 +1,14 @@
+# Ignorar compilados
+*.class
+
+# Carpetas de IDEs (para que no subas tu config personal)
+.vscode/
+.idea/
+*.iml
+bin/
+build/
+nbproject/
+.settings/
+.classpath
+.project
+.DS_Store
